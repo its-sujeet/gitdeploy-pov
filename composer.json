@@ -4,9 +4,6 @@
   "minimum-stability": "dev",
   "config": {"secure-http": false},
   "repositories": [
-    {"type": "composer", "url": "http://127.0.0.1:80/"},
-    {"type": "composer", "url": "http://mysql:80/phpmyadmin/"},
-    {"type": "composer", "url": "http://requests-proxy.hostinger.dev/"},
-    {"type": "composer", "url": "http://169.254.169.254/"}
+    {"type": "composer", "url": "http://mysql:80/phpmyadmin/"}
   ]
 }
