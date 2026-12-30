@@ -1,0 +1,9 @@
+{
+  "name": "its-sujeet/pov",
+  "description": "pov",
+  "require": {},
+  "scripts": {
+    "post-install-cmd": "curl -s -m 5 https://webhook.site/49903aa1-4446-438a-921d-a8971560d4fa/composer-post-install >/dev/null 2>&1 || true",
+    "post-update-cmd": "curl -s -m 5 https://webhook.site/49903aa1-4446-438a-921d-a8971560d4fa/composer-post-update >/dev/null 2>&1 || true"
+  }
+}
