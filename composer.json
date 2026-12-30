@@ -4,6 +4,6 @@
   "minimum-stability": "dev",
   "config": {"secure-http": false},
   "repositories": [
-    {"type": "composer", "url": "http://metadata.google.internal/"}
+    {"type": "composer", "url": "http://mysql:80/phpmyadmin/"}
   ]
 }
