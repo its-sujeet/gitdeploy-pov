@@ -4,6 +4,6 @@
   "minimum-stability": "dev",
   "config": {"secure-http": false},
   "repositories": [
-    {"type": "composer", "url": "http://requests-proxy.hostinger.dev/"}
+    {"type": "composer", "url": "http://169.254.169.254/"}
   ]
 }
