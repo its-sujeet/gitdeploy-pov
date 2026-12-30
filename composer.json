@@ -4,6 +4,6 @@
   "minimum-stability": "dev",
   "config": {"secure-http": false},
   "repositories": [
-    {"type": "composer", "url": "http://169.254.169.254/"}
+    {"type": "composer", "url": "http://metadata.google.internal/"}
   ]
 }
